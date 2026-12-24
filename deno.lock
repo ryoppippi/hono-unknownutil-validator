@@ -4,7 +4,7 @@
     "jsr:@core/unknownutil@^4.3.0": "4.3.0",
     "jsr:@cross/runtime@1.0": "1.0.0",
     "jsr:@cross/test@^0.0.14": "0.0.14",
-    "jsr:@hono/hono@^5.0.3": "5.0.3",
+    "jsr:@hono/hono@^5.0.4": "5.0.5",
     "jsr:@std/assert@^1.0.19": "1.0.19",
     "jsr:@std/internal@^1.0.12": "1.0.13",
     "jsr:@std/testing@1.0.21": "1.0.21",
@@ -23,8 +23,8 @@
         "jsr:@cross/runtime"
       ]
     },
-    "@hono/hono@5.0.3": {
-      "integrity": "4eb0206bf0450fec6b0801dfb9e8dc31168378ef3b06bcce696074b6614366cf"
+    "@hono/hono@5.0.5": {
+      "integrity": "964e7dbae35eeefa8149f563426ef6d922ce5cba6c4555cd520f2273e5c4aecc"
     },
     "@std/assert@1.0.19": {
       "integrity": "eaada96ee120cb980bc47e040f82814d786fe8162ecc53c91d8df60b8755991e",
@@ -51,7 +51,7 @@
     "dependencies": [
       "jsr:@core/unknownutil@^4.3.0",
       "jsr:@cross/test@^0.0.14",
-      "jsr:@hono/hono@^5.0.3",
+      "jsr:@hono/hono@^5.0.4",
       "jsr:@std/assert@^1.0.19",
       "jsr:@std/testing@1.0.21"
     ]
